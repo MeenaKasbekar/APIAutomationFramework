@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/MeenaKasbekar/APIAutomationFramework/src">
+        <classes>
+            <class name="com.testingrest.tests.restfullbooker.crud.TestCreateBooking">
+                <methods>
+                    <include name="testCreateBookingPOST_Positive"/>
+                    <include name="testCreateBookingPOST_Negative"/>
+                    <include name="testCreateBookingPOST_POSITIVE_CHINESE"/>
+                    <include name="testCreateBookingPOST_POSITIVE_FAKER_RANDOM_DATA"/>
+                </methods>
+            </class>
+            <class name="com.testingrest.tests.restfullbooker.crud.TestCreateToken">
+                <methods>
+                    <include name="testTokenPOST"/>
+                    <include name="testTokenPOST_Negative"/>
+                </methods></class><class name="com.testingrest.tests.restfullbooker.crud.TestHealthCheck">
+            <methods>
+                <include name="testGETHealthCheck"/>
+            </methods>
+        </class>
+            <class name="com.testingrest.tests.restfullbooker.crud.TestVWOLogin">
+                <methods>
+                    <include name="test_VWO_Login_Positive"/>
+                </methods>
+            </class>
+            <class name="com.testingrest.tests.restfullbooker.e2eintegration.TestIntegrationFlow1">
+                <methods>
+                    <include name="testCreateBooking"/>
+                    <include name="testVerifyBookingId"/>
+                    <include name="testUpdateBookingByID"/>
+                    <include name="testDeleteBookingById"/>
+                </methods>
+            </class>
+            <class name="com.testingrest.tests.restfullbooker.e2eintegration.TestIntegrationFlow2">
+                <methods>
+                    <include name="testCreateBooking"/><include name="testDeleteBookingById"/>
+                    <include name="testVerifyBookingId"/>
+                </methods>
+            </class>
+            <class name="com.testingrest.tests.restfullbooker.sample.TestIntegrationSample">
+                <methods>
+                    <include name="testCreateBooking"/>
+                    <include name="testVerifyBookingId"/>
+                    <include name="testUpdateBookingByID"/>
+                    <include name="testDeleteBookingById"/></methods>
+            </class>
+        </classes>
+    </test>
+</suite>
+
